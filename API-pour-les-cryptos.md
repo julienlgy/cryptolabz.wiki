@@ -1,0 +1,1 @@
+[Cryptocompare](https://min-api.cryptocompare.com/)
